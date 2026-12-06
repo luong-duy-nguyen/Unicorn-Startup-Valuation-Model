@@ -20,7 +20,7 @@ NUM_COLS = ["join_year", "years_to_unicorn", "log_funding", "num_investors"]
 
 @st.cache_data
 def load_data():
-    df = pd.read_csv("data/clean_data.csv")
+    df = pd.read_csv("clean_data.csv")
     df["log_funding"] = np.log(df["funding_b"])
     return df
 
