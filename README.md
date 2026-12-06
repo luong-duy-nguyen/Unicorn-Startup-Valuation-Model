@@ -7,7 +7,6 @@
 **Live app:** [[Streamlit link]](https://unicorn-startup-valuation.streamlit.app/)
 
 ![App screenshot: <img width="1384" height="644" alt="image" src="https://github.com/user-attachments/assets/90b26f70-1dd8-4449-95ba-05a8676204c7" />
-<img width="1388" height="542" alt="image" src="https://github.com/user-attachments/assets/c008e3a1-4b97-44ea-810d-1fa31c9bc1ee" />
 
 
 ## Data
