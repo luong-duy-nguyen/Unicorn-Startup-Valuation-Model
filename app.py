@@ -1,7 +1,7 @@
 """Unicorn Valuation Model: Streamlit app.
 
 Run locally:  streamlit run app.py
-Needs data/clean_data.csv (made by analysis.ipynb).
+Needs clean_data.csv in the same folder (made by analysis.ipynb).
 """
 import numpy as np
 import pandas as pd
