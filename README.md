@@ -14,7 +14,7 @@ Given a few public facts about a startup that has already reached a $1B+ valuati
 
 ## Data
 
-- Kaggle "Unicorn Companies" dataset, compiled from the [CB Insights Global Unicorn Club](https://www.cbinsights.com/research-unicorn-companies) list.
+- Kaggle [Unicorn Companies](https://www.kaggle.com/datasets/adilshamim8/startup-growth-and-investment-data) dataset, compiled from the [CB Insights Global Unicorn Club](https://www.cbinsights.com/research-unicorn-companies) list.
 - 1,074 companies, 10 columns. One row is one private company valued at $1B or more (snapshot around 2022).
 
 ## Method
